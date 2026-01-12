@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:black;
+    color: white;
+    text-align: center;
+}
+
+table {
+    width: 95%;
+    margin: 20px auto;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #2f7d1a;
+    color: white;
+}
+
+.day-head {
+    background-color: #2f7d1a;
+}
+
+.day {
+    font-weight: bold;
+}
+
+td {
+    background-color: #111;
+}
+.blue{
+    background-color:skyblue;
+    
+}
